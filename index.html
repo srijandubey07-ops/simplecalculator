@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Operations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input {
+            padding: 5px;
+            margin: 5px;
+            width: 80px;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="background-color: blue; border: 2px black;" >Simple Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+    <br>
+    <button onclick="add()" style="background-color: blueviolet;">Add</button>
+    <button onclick="subtract()" style="background-color: rgb(109, 139, 0);">Subtract</button>
+    <button onclick="multiply()" style="background-color: rgb(128, 165, 42);">Multiply</button>
+
+    <p id="result">Result : </p>
+
+    <script>
+        function add() {
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a + b);
+        }
+
+        function subtract() {
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a - b);
+        }
+
+        function multiply() {
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Result: " + (a * b);
+        }
+    </script>
+
+</body>
+</html>
